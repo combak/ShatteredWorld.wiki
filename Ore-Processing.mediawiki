@@ -3,8 +3,8 @@
 ! Mod
 ! Smelting 
 (Vanilla)
-! Smeltery 
-(Tinker's Construct)
+! Smeltery <br />(Tinker's Construct)
+! Alloy Sm
 |-
 | test
 | test
