@@ -1,10 +1,14 @@
 {| border="1"
 ! Item
 ! Mod
-! Smelting 
-(Vanilla)
-! Smeltery <br />(Tinker's Construct)
-! Alloy Sm
+! Smelting<br />(Vanilla)
+! Smeltery<br />(Tinker's Construct)
+! Alloy Smelter<br />EnderIO
+! Alloy Smelter<br />Forst Day
+! Redstone Furnace<br />Thermal Expansion
+! Induction Smelter<br />Thermal Expansion
+! QED<br />Extra Utillities
+! Pulverizer<br />Thermal Expansion
 |-
 | test
 | test
