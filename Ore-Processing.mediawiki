@@ -5,7 +5,7 @@
 (Vanilla)
 ! Smeltery 
 (Tinker's Construct)
-| -
+|-
 | test
 | test
 | test
