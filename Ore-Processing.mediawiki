@@ -1,1 +1,13 @@
-
+{| border="1"
+! Item
+! Mod
+! Smelting 
+(Vanilla)
+! Smeltery 
+(Tinker's Construct)
+| -
+| test
+| test
+| test
+| test
+|}
