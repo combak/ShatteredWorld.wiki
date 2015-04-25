@@ -1,4 +1,4 @@
-{| border="1" style="font-size:6"
+{| border="1" style="font-size:50%"
 ! Item
 ! Mod
 ! Smelting<br />(Vanilla)
