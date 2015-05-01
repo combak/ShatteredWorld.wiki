@@ -7,7 +7,7 @@ Das Script ist in folgende Abschnitte eingeteilt:
 - Fluid Registry
 - Custom Crafting Recipies - Shaped
 - Custom Crafting Recipies - Shapeless
-- Machine/Magic-Block Processing Recipies  - <Name>
+- Machine/Magic-Block Processing Recipies  - Name des Blocks
 
 # Value (val) Naming
 
