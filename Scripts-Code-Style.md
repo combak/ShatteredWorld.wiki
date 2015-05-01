@@ -1,6 +1,4 @@
-# Scripts Code Style
-
-## Structure
+# Structure
 Das Script ist in folgende Abschnitte eingeteilt:
 - imports
 - Blocks
@@ -11,7 +9,7 @@ Das Script ist in folgende Abschnitte eingeteilt:
 - Custom Crafting Recipies - Shapeless
 - Machine/Magic-Block Processing Recipies  - <Name>
 
-## Value (val) Naming
+# Value (val) Naming
 
 **Block/Item Namen**
 Der Name beginnt mit dem Modnamen gefolgt von Item/Block-Namen und optional einem Type bspw. Ingot, Nugget oder Block. 
@@ -28,7 +26,7 @@ Der Name beginnt mit fr für Fluid Registry gefolgt von dem Namen der Flüssigke
 
 `val <fr><name>`
 
-## Mod naming convention
+# Mod naming convention
 Abkürzung maximal 10 Zeichen.
 <pre>
 <u><b>Modname    = Mod</b></u>
