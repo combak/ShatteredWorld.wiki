@@ -48,8 +48,9 @@ gardStuff  = Garden Stuff
 harvCraft  = HarvestCraft
 natura     = Natura
 rsArsenal  = Redstone Arsenal
-ThermExp   = Thermal Expansion
-ThermFound = Thermal Foundation
+thaumcraft = Thaumcraft
+thermExp   = Thermal Expansion
+thermFound = Thermal Foundation
 tConstruct = Tinkers Construct
 vanilla    = Minecraft Vanilla
 </pre>
