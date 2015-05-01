@@ -34,6 +34,7 @@ Abkürzung maximal 10 Zeichen.
 <u><b>Modname    = Mod</b></u>
 agriCraft  = AgriCraft
 appEng     = Applied Energistics2
+arsMagica  = Ars Magica 2
 bloodMagic = Blood Magic
 botania    = Botania
 buildCraft = BuildCraft
