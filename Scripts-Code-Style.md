@@ -29,7 +29,7 @@ Der Name beginnt mit fr für Fluid Registry gefolgt von dem Namen der Flüssigke
 `val <fr><name>`
 
 # Value (val) Array/ItemStack
-Die einzelnen Einträge im Array soll der Index und ein Namen/Kommentar zugewiesen werden siehe bspw. [Forestry-zs](https://github.com/combak/ShatteredWorld/blob/master/scripts/Forestry.zs)
+Die einzelnen Einträge im Array soll der Index und ein Namen/Kommentar zugewiesen werden siehe bspw. [Forestry.zs](https://github.com/combak/ShatteredWorld/blob/master/scripts/Forestry.zs)
 
 # Mod naming convention
 Abkürzung maximal 10 Zeichen.
