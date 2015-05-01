@@ -1,0 +1,54 @@
+# Scripts Code Style
+
+## Structure
+Das Script ist in folgende Abschnitte eingeteilt:
+- imports
+- Blocks
+- Items
+- Ore Dictionary
+- Fluid Registry
+- Custom Crafting Recipies - Shaped
+- Custom Crafting Recipies - Shapeless
+- Machine/Magic-Block Processing Recipies  - <Name>
+
+## Value (val) Naming
+
+**Block/Item Namen**
+Der Name beginnt mit dem Modnamen gefolgt von Item/Block-Namen und optional einem Type bspw. Ingot, Nugget oder Block. 
+
+`val <modname><item/block-name>[type]`
+
+**Ore Dictionary**
+Der Name beginnt mit dem Kürdel od für Ore Dictionary gefolgt von Namen und optional einem Type bspw. Ingot, Nugget oder Block. 
+
+`val <od><name>[type]`
+
+**Fluid Registry**
+Der Name beginnt mit fr für Fluid Registry gefolgt von dem Namen der Flüssigkeit
+
+`val <fr><name>`
+
+## Mod naming convention
+Abkürzung maximal 10 Zeichen.
+<pre>
+<u><b>Modname    = Mod</b></u>
+agriCraft  = AgriCraft
+appEng     = Applied Energistics2
+bloodMagic = Blood Magic
+botania    = Botania
+buildCraft = BuildCraft
+chisel     = Chisel 2
+dimAnchor  = Dimensional Anchors
+enderio    = EnderIO
+exNihilo   = Ex Nihilo
+forestDay  = Forest Day
+forestry   = Forestry
+gardStuff  = Garden Stuff
+harvCraft  = HarvestCraft
+natura     = Natura
+rsArsenal  = Redstone Arsenal
+ThermExp   = Thermal Expansion
+ThermFound = Thermal Foundation
+tConstruct = Tinkers Construct
+vanilla    = Minecraft Vanilla
+</pre>
