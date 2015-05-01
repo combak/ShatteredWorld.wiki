@@ -9,6 +9,8 @@ Das Script ist in folgende Abschnitte eingeteilt:
 - Custom Crafting Recipies - Shapeless
 - Machine/Magic-Block Processing Recipies  - Name des Blocks
 
+Beispiel: https://github.com/combak/ShatteredWorld/blob/master/scripts/AppliedEnergistics2.zs
+
 # Value (val) Naming
 
 **Block/Item Namen**
