@@ -45,6 +45,7 @@ chisel     = Chisel 2
 dimAnchor  = Dimensional Anchors
 enderio    = EnderIO
 exNihilo   = Ex Nihilo
+extUtil    = Extra Utilities
 forestDay  = Forest Day
 forestry   = Forestry
 gardStuff  = Garden Stuff
