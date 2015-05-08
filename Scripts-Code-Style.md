@@ -44,6 +44,7 @@ buildCraft = BuildCraft
 bcAddition = BuildCraft Additions
 chisel     = Chisel 2
 dimAnchor  = Dimensional Anchors
+dracEvo    = Draconic Evolution
 enderio    = EnderIO
 exNihilo   = Ex Nihilo
 extUtil    = Extra Utilities
