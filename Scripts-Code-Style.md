@@ -5,6 +5,7 @@ Das Script ist in folgende Abschnitte eingeteilt:
 - Items
 - Ore Dictionary
 - Fluid Registry
+- Ore Dictionary Changes
 - Custom Crafting Recipies - Shaped
 - Custom Crafting Recipies - Shapeless
 - Machine/Magic-Block Processing Recipies  - Name des Blocks
