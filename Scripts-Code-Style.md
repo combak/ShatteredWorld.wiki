@@ -41,6 +41,7 @@ arsMagica  = Ars Magica 2
 bloodMagic = Blood Magic
 botania    = Botania
 buildCraft = BuildCraft
+bcAddition = BuildCraft Additions
 chisel     = Chisel 2
 dimAnchor  = Dimensional Anchors
 enderio    = EnderIO
