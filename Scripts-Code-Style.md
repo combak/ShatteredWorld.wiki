@@ -46,6 +46,7 @@ chisel     = Chisel 2
 dimAnchor  = Dimensional Anchors
 dracEvo    = Draconic Evolution
 enderio    = EnderIO
+enderTech  = Ender Tech
 exNihilo   = Ex Nihilo
 extUtil    = Extra Utilities
 forestDay  = Forest Day
