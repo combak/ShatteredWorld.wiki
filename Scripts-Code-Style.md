@@ -6,9 +6,9 @@ Das Script ist in folgende Abschnitte eingeteilt:
 - Ore Dictionary
 - Fluid Registry
 - Ore Dictionary Changes
-- Custom Crafting Recipies - Shaped
-- Custom Crafting Recipies - Shapeless
-- Machine/Magic-Block Processing Recipies  - Name des Blocks
+- Custom Crafting Recipes - Shaped
+- Custom Crafting Recipes - Shapeless
+- Machine/Magic-Block Processing Recipes  - Name des Blocks
 
 Beispiel: [AppliedEnergistics2.zs](https://github.com/combak/ShatteredWorld/blob/master/scripts/AppliedEnergistics2.zs)
 
