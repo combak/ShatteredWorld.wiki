@@ -39,6 +39,7 @@ Abkürzung maximal 10 Zeichen.
 agriCraft  = AgriCraft
 appEng     = Applied Energistics2
 arsMagica  = Ars Magica 2
+autoPack   = AutoPackager
 bloodMagic = Blood Magic
 botania    = Botania
 buildCraft = BuildCraft
