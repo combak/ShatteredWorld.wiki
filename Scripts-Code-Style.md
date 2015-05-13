@@ -50,6 +50,7 @@ dracEvo    = Draconic Evolution
 enderio    = EnderIO
 enderTech  = Ender Tech
 exNihilo   = Ex Nihilo
+extCell    = ExtraCells
 extUtil    = Extra Utilities
 forestDay  = Forest Day
 forestry   = Forestry
