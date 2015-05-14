@@ -36,6 +36,7 @@ Die einzelnen Einträge im Array soll der Index und ein Namen/Kommentar zugewies
 Abkürzung maximal 10 Zeichen.
 <pre>
 <u><b>Modname    = Mod</b></u>
+advGene    = Advanced Generators
 agriCraft  = AgriCraft
 appEng     = Applied Energistics2
 arsMagica  = Ars Magica 2
