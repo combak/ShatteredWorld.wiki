@@ -22,12 +22,12 @@ Der Name beginnt mit dem Modnamen gefolgt von Item/Block-Namen und optional eine
 **Ore Dictionary**
 Der Name beginnt mit dem Kürdel od für Ore Dictionary gefolgt von Namen und optional einem Type bspw. Ingot, Nugget oder Block. 
 
-`val <od><name>[type]`
+`val od<name>[type]`
 
 **Fluid Registry**
 Der Name beginnt mit fr für Fluid Registry gefolgt von dem Namen der Flüssigkeit
 
-`val <fr><name>`
+`val fr<name>`
 
 # Value (val) Array/ItemStack
 Die einzelnen Einträge im Array soll der Index und ein Namen/Kommentar zugewiesen werden siehe bspw. [Forestry.zs](https://github.com/combak/ShatteredWorld/blob/master/scripts/Forestry.zs), damit auf einen Blick erkennbar ist um was es sich handelt.
