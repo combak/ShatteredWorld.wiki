@@ -46,6 +46,7 @@ botania    = Botania
 buildCraft = BuildCraft
 bcAddition = BuildCraft Additions
 chisel     = Chisel 2
+custNPC    = Custom NPCs
 dimAnchor  = Dimensional Anchors
 dracEvo    = Draconic Evolution
 enderio    = EnderIO
