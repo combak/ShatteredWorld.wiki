@@ -65,4 +65,5 @@ thermExp   = Thermal Expansion
 thermFound = Thermal Foundation
 tConstruct = Tinkers Construct
 vanilla    = Minecraft Vanilla
+witchGad   = Witching Gadgets
 </pre>
