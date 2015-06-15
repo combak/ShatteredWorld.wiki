@@ -54,6 +54,7 @@ enderTech  = Ender Tech
 exNihilo   = Ex Nihilo
 extCell    = ExtraCells
 extUtil    = Extra Utilities
+forbMagic  = Thaumcraft - Forbidden Magic
 forestDay  = Forest Day
 forestry   = Forestry
 gardStuff  = Garden Stuff
@@ -65,5 +66,5 @@ thermExp   = Thermal Expansion
 thermFound = Thermal Foundation
 tConstruct = Tinkers Construct
 vanilla    = Minecraft Vanilla
-witchGad   = Witching Gadgets
+witchGad   = Thaumcraft - Witching Gadgets
 </pre>
