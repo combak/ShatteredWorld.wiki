@@ -52,6 +52,7 @@ dracEvo    = Draconic Evolution
 enderio    = EnderIO
 enderTech  = Ender Tech
 exNihilo   = Ex Nihilo
+extBees    = Extra Bees
 extCell    = ExtraCells
 extUtil    = Extra Utilities
 forbMagic  = Thaumcraft - Forbidden Magic
