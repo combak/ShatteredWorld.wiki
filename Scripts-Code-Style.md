@@ -51,6 +51,7 @@ dimAnchor  = Dimensional Anchors
 dracEvo    = Draconic Evolution
 enderio    = EnderIO
 enderTech  = Ender Tech
+exAstris   = Ex Astris
 exNihilo   = Ex Nihilo
 extBees    = Extra Bees
 extCell    = ExtraCells
