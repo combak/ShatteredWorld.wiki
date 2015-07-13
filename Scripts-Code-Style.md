@@ -5,6 +5,7 @@ Das Script ist in folgende Abschnitte eingeteilt:
 - Items
 - Ore Dictionary
 - Fluid Registry
+- (Mixed) Data Structures
 - Ore Dictionary Changes
 - Custom Crafting Recipes - Shaped
 - Custom Crafting Recipes - Shapeless
