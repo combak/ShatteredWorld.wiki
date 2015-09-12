@@ -1,0 +1,12 @@
+Um die gespeicherten NPCs etwas sinnvoll zu sortieren bitte an folgende Einteilung halten:
+<pre>
+Tab1: Die Elfen
+Tab2: Die Zwerge
+Tab3: frei
+Tab4: frei
+Tab5: frei
+Tab6: frei
+Tab7: frei
+Tab8: frei
+Tab9: Die Bewahrer / Verwaltung / Transport
+</pre>
