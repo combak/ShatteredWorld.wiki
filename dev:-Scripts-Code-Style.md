@@ -63,6 +63,7 @@ forestry   = Forestry
 gardStuff  = Garden Stuff
 harvCraft  = HarvestCraft
 natura     = Natura
+projred    = ProjectRed
 rsArsenal  = Redstone Arsenal
 thaumcraft = Thaumcraft
 thermExp   = Thermal Expansion
