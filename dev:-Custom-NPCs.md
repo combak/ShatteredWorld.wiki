@@ -2,7 +2,7 @@ Um die gespeicherten NPCs etwas sinnvoll zu sortieren bitte an folgende Einteilu
 <pre>
 Tab1: Die Elfen
 Tab2: Die Zwerge
-Tab3: frei
+Tab3: Quest Bosse
 Tab4: frei
 Tab5: frei
 Tab6: frei
